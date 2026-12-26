@@ -1,23 +1,739 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+  <title>2027 폴스타4 보험료 산정·특약·실전 비교 완벽 가이드</title>
+  <meta name="description" content="2027년형 폴스타4 리어·듀얼모터 보험료 산정 기준, 390kW 대차 한도, 전기차 특약 할인율, 화재안심보험 및 경력인정·대물·자차 시뮬레이션을 확인하세요." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="date" content="2026-12-26" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="2027 폴스타4 보험료 산정·특약·실전 비교 완벽 가이드" />
+  <meta property="og:description" content="2027년형 폴스타4 리어·듀얼모터 보험료 산정 기준, 390kW 대차 한도, 전기차 특약 할인율, 화재안심보험 및 경력인정·대물·자차 시뮬레이션을 확인하세요." />
+  <meta property="article:published_time" content="2026-12-26" />
+  <meta property="article:modified_time" content="2026-12-26" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --surface-accent: #f0f5ff;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --primary: #1d4ed8;
+      --primary-dark: #1e3a8a;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 18px 48px;
+    }
+    header {
+      border-bottom: 2px solid var(--text);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .meta-line {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+      line-height: 1.3;
+      margin: 0 0 16px;
+      letter-spacing: -0.02em;
+    }
+    .bluf-box {
+      background: var(--surface-accent);
+      border-left: 4px solid var(--primary);
+      padding: 16px 18px;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.98rem;
+    }
+    .bluf-box strong { color: var(--primary-dark); }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 24px 0 32px;
+    }
+    nav.toc h2 {
+      font-size: 1rem;
+      margin: 0 0 10px;
+      border: 0;
+      padding: 0;
+    }
+    nav.toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 6px 16px;
+      font-size: 0.94rem;
+    }
+    nav.toc a {
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+    nav.toc a:hover { text-decoration: underline; }
+    section { margin-bottom: 40px; }
+    h2 {
+      font-size: 1.4rem;
+      line-height: 1.35;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: #0f172a;
+    }
+    h3 {
+      font-size: 1.12rem;
+      line-height: 1.4;
+      margin: 24px 0 10px;
+      color: var(--primary-dark);
+    }
+    p { margin: 0 0 14px; }
+    ul, ol { margin: 0 0 16px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 14px 0 22px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 580px;
+      font-size: 0.92rem;
+      background: #fff;
+    }
+    caption {
+      caption-side: top;
+      text-align: left;
+      font-weight: 700;
+      padding: 10px 14px;
+      background: #f1f5f9;
+      border-bottom: 1px solid var(--border);
+      color: #0f172a;
+      font-size: 0.92rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: left;
+      vertical-align: top;
+    }
+    thead th {
+      background: var(--surface);
+      font-weight: 700;
+      color: #0f172a;
+      border-bottom: 2px solid var(--border);
+    }
+    tbody tr:last-child td { border-bottom: 0; }
+    dl.info-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 14px 0 22px;
+    }
+    dl.info-list dt {
+      font-weight: 700;
+      color: #0f172a;
+      margin-top: 12px;
+    }
+    dl.info-list dt:first-child { margin-top: 0; }
+    dl.info-list dd {
+      margin: 4px 0 0;
+      color: var(--muted);
+    }
+    .callout {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 16px 0 20px;
+      font-size: 0.94rem;
+    }
+    .sim-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 24px;
+      background: #fff;
+    }
+    .sim-card h3 { margin-top: 0; }
+    .faq-item {
+      border-bottom: 1px solid #e2e8f0;
+      padding: 14px 0;
+    }
+    .faq-item:last-child { border-bottom: 0; }
+    .faq-item h3 { margin-top: 0; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 2px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--muted);
+      background: var(--surface);
+      padding: 18px;
+      border-radius: 8px;
+    }
+    footer p { margin-bottom: 8px; }
+    footer p:last-child { margin-bottom: 0; }
+    @media (max-width: 600px) {
+      .container { padding: 16px 14px 36px; }
+      h2 { font-size: 1.25rem; }
+      table { font-size: 0.86rem; }
+      th, td { padding: 8px 10px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "#webpage",
+        "name": "2027 폴스타4 보험료 산정·특약·실전 비교 완벽 가이드",
+        "description": "2027년형 폴스타4 리어·듀얼모터 보험료 산정 기준, 390kW 대차 한도, 전기차 특약 할인율, 화재안심보험 및 경력인정·대물·자차 시뮬레이션을 확인하세요.",
+        "inLanguage": "ko",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26"
+      },
+      {
+        "@type": "Article",
+        "@id": "#article",
+        "isPartOf": { "@id": "#webpage" },
+        "headline": "2027 폴스타4 보험료 산정 기준·특약 할인·실전 시뮬레이션 가이드",
+        "description": "2027년형 폴스타4 쿠페의 트림별 차량가액과 대차료 분기점, 가입경력 인정제도, 전기차 전용 특약 할인율, 전기자동차 화재안심보험, 자차 자기부담금 및 물적사고 할증기준을 정리한 안내 문서입니다.",
+        "inLanguage": "ko",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faqpage",
+        "isPartOf": { "@id": "#webpage" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "폴스타4 보험료가 일반 국산 중형 전기차보다 비싼 편인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "폴스타4는 2027년형 기준 출고가가 6,690만 원에서 8,190만 원대 수준이고 수입 전기차 부품비와 수리비 구조가 반영되어 자기차량손해 담보 비중이 국산 중형 전기차보다 높게 형성되는 편입니다. 다만 실제 자차 요율은 분기마다 갱신되는 보험개발원 차량모델등급([직접 확인 필요: 보험개발원 차량모델등급 조회])과 운전자의 무사고 등급에 따라 크게 달라집니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "폴스타4는 파일럿 팩이 기본인데 첨단안전장치 할인 특약을 자동으로 적용받나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2027년형 폴스타4에는 파일럿 어시스트와 자동긴급제동 등 주행 보조 장치가 기본 적용되지만, 첨단안전장치 할인 특약은 보험사 전산에서 출고 사양을 직접 선택하거나 장착 증빙을 확인해야 적용되는 경우가 많습니다. 또한 단일 장치 인정인지 복합 장치 동시 장착 기준인지에 따라 할인율(최대 약 24.1% 범위)이 달라지므로 가입 단계에서 특약 체크 여부를 반드시 확인해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "폴스타4는 전기차 화재안심보험이 자동 적용되니 대물배상을 2억 원만 가입해도 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아닙니다. 2026년 7월 시행된 전기자동차 화재안심보험(참여 제작사 폴스타오토모티브코리아 포함)은 최초 등록 후 10년 이내 차량의 주차 또는 충전 중 발생한 화재로 인한 제3자 대물 피해만 사고당 최대 150억 원 한도로 보장합니다. 주행 중 교통사고나 충돌 직후 발생한 화재, 다중 추돌에 따른 배상 책임은 기존 자동차보험 대물배상 한도 내에서 처리되므로 고가 차량과 충전 인프라 환경을 고려해 10억 원 설정이 권장됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "사회초년생이 폴스타4를 구매할 때 부모님과 99대 1 공동명의를 하는 게 무조건 유리한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "단기적인 첫해 보험료 절감에는 유리할 수 있으나 장기적인 무사고 등급 축적 측면에서는 불리할 수 있습니다. 등록원부 지분 1%를 가진 부모를 기명피보험자로 두면 부모의 우량 등급이 적용되지만, 추후 자녀 단독명의로 전환할 때 부모의 무사고 할인·할증 등급은 승계되지 않고 자녀 본인은 최대 3년의 종피보험자 가입경력과 최근 3년 무사고 경력만 제한적으로 인정받기 때문입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "폴스타4 배터리 파손 시 기본 자차보험 외에 배터리 신품가액 보상 특약이 왜 필요한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "기본 자기차량손해 담보는 사고로 고전압 배터리(폴스타4 기준 100kWh)를 신품으로 교체해야 할 때 차량 연식에 따른 감가상각 비용을 제외하고 보상하는 구조입니다. 배터리 신품가액(신가) 보상 특약에 가입해 두면 감가상각으로 인해 차주가 떠안아야 하는 신품 교체 차액을 약관 조건 내에서 보전받을 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "보험 기간 중간에 배우자나 가족을 운전자로 추가하면 당일부터 바로 보장되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "일반적인 운전자 범위 변경과 단기운전자확대특약은 변경 신청일 당일 24시(다음 날 0시)부터 효력이 발생하는 것이 원칙이므로 당일 운전 중 사고는 보상에서 제외됩니다. 당일 즉시 다른 운전자가 운전해야 한다면 실시간 효력이 개시되는 임시운전자 특약 제공 여부를 확인하거나, 운전할 본인이 직접 원데이 자동차보험에 가입해야 보상 공백을 막을 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "폴스타4 접촉사고 수리비가 200만 원 이하로 나오면 다음 해 보험료가 전혀 오르지 않나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "물적사고 할증기준금액 200만 원 이하의 단건 사고는 사고점수 0.5점이 적용되어 할인·할증 등급 하락은 피할 수 있으나, 직전 3년 무사고 할인 혜택 유예와 사고 건수별 특성요율 반영으로 갱신 보험료는 인상될 수 있습니다. 만기 갱신 전에 보험사로부터 지급 보험금 규모와 3년 예상 보험료 인상분을 비교 확인한 뒤 소액이라면 보험금 환입 제도를 검토하는 것이 유리합니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="meta-line">
+        적용 기준: 2027년형 폴스타 4 및 2027년 적용 자동차보험 제도 | 최종 확인일:
+        <time datetime="2026-12-26" data-auto-date="latest">2026년 12월 26일</time>
+      </div>
+      <h1>2027 폴스타4 보험료 산정 기준·전기차 특약·실전 시뮬레이션 가이드</h1>
+      <div class="bluf-box" role="region" aria-label="핵심 요약">
+        <strong>핵심 결론:</strong> 2027년형 폴스타4 보험료는 차량 출고가(6,690만~8,190만 원대)에 연동된 <strong>자기차량손해(자차) 담보</strong>와 <strong>가입경력·무사고 등급</strong>, 그리고 <strong>할인 특약 조합</strong>이 전체 지출의 대부분을 결정합니다. 특히 폴스타4 듀얼 모터(400kW)는 390kW 이상 고출력 전기차 대차 기준을 적용받으며, 폴스타코리아가 <strong>전기자동차 화재안심보험(최대 150억 원)</strong> 참여사에 포함되어 있으나 주행 중 사고·배터리 감가상각은 자동차보험 대물 10억 원 및 전기차 전용 특약으로 별도 대비해야 합니다.
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="문서 목차">
+      <h2>문서 목차</h2>
+      <ol>
+        <li><a href="#sec-structure">폴스타4 보험료 산정 구조 및 할인·할증 원리</a></li>
+        <li><a href="#sec-trims">2027년형 폴스타4 트림별 가액·390kW 대차 기준</a></li>
+        <li><a href="#sec-riders">주요 일반·전기차 전용 특약 요건 및 할인율 범위</a></li>
+        <li><a href="#sec-disputes">실무 분쟁·예외 기준 및 2027년 적용 최신 제도</a></li>
+        <li><a href="#sec-simulations">초세분화 실전 시뮬레이션 3건 (지수·비율 모델)</a></li>
+        <li><a href="#sec-faq">자주 묻는 질문 (FAQ)</a></li>
+      </ol>
     </nav>
+
     <main>
-      <h1>Home page</h1>
+      <article>
+        <section id="sec-structure">
+          <h2>1. 폴스타4 보험료 산정 구조 및 할인·할증 원리</h2>
+          <p>폴스타4 자동차보험료는 운전자의 <strong>인적 위험 요소(연령·가입경력·무사고 등급·사고 건수)</strong>와 차량의 <strong>물적 위험 요소(차량기준가액·차량모델등급·부속품 가액)</strong>를 곱한 뒤 특약 할인율을 차감해 산정됩니다. 개별 보험사마다 손해율 경험통계가 다르므로 동일한 폴스타4 차량이라도 보험사별 최종 견적은 상이하게 산출됩니다.</p>
+
+          <dl class="info-list">
+            <dt>연령 한정 및 운전자 범위 요율</dt>
+            <dd>만 26세·30세·35세 이상 등 연령 제한과 기명피보험자 1인·부부·가족 한정 조합에 따라 기본 보험료가 가장 크게 변동합니다. 금융감독원 안내 예시 기준 1인 한정(약 19.4% 절감)과 연령 한정(약 33.3% 절감)을 함께 적용할 경우 전연령·누구나 조건 대비 40%대 후반까지 기본 보험료가 낮아집니다.</dd>
+
+            <dt>보험가입경력요율 및 경력 인정제도 (최대 3년)</dt>
+            <dd>최초 가입자(경력 1년 미만)는 사고 위험이 높다고 보아 참조순보험요율서 기준 100.0%(경력 3년 이상 71.1% 대비 높은 할증 구조)가 적용됩니다. 부모·배우자 보험의 종피보험자 운전경력, 군 운전병 복무 기간, 장기렌터카(일·시간 단위 제외) 임차 운전경력을 합산해 최대 3년까지 인정받을 수 있습니다.</dd>
+
+            <dt>할인·할증 등급 (1Z~29P) 및 사고점수제</dt>
+            <dd>과거 사고 이력에 따라 29개 등급(1Z~29P, 숫자가 높을수록 우량)으로 구분되며 최초 가입 시 11Z등급에서 출발합니다. 연간 무사고 시 1등급씩 상승해 할인되며, 사고 발생 시 물적사고 할증기준금액 초과 여부(1점, 1등급 하락) 또는 이하(0.5점, 등급 유지)와 인적 피해 급수에 따라 최대 3년간 할인 유예 또는 할증이 적용됩니다.</dd>
+
+            <dt>보험개발원 차량모델등급 (1~26등급)</dt>
+            <dd>차종별 충돌 시 손상성과 수리성, 부품 가격, 손해율을 평가해 1등급(참조 등급요율 200%)부터 26등급(50%)까지 나누며 자기차량손해 보험료의 직접 기준이 됩니다. 16등급(100%)을 중심으로 1등급 변동 시 자차 보험료가 약 5%(1~5등급 고위험 구간은 약 10%) 차이 납니다.</dd>
+          </dl>
+
+          <div class="callout">
+            <strong>차량 고유 등급 확인 안내:</strong> 폴스타4의 세부 트림별 차량모델등급 및 기준가액은 보험개발원의 분기별 손해율 재산정에 따라 수시로 조정됩니다. 정확한 최신 등급은 <strong>[직접 확인 필요: 보험개발원 차량모델등급 조회]</strong>를 통해 확인하시기 바랍니다.
+          </div>
+        </section>
+
+        <section id="sec-trims">
+          <h2>2. 2027년형 폴스타4 트림별 가액 및 390kW 대차료 분기점</h2>
+          <p>2027년형 폴스타4 쿠페는 동일한 100kWh 배터리를 탑재하지만 <strong>리어 모터(6,690만 원)</strong>와 <strong>듀얼 모터(6,990만 원)</strong>의 출력 및 옵션 선택 여부에 따라 자차 가입금액과 사고 시 대차(렌트) 한도가 달라집니다. 특히 듀얼 모터는 최고출력 400kW에 달해 금융감독원 표준약관상 고출력 전기차 특례 구간에 해당합니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>2027년형 폴스타4 트림별 차량가격·출력·주행거리 및 보험 설계 핵심 포인트 비교</caption>
+              <thead>
+                <tr>
+                  <th>구분</th>
+                  <th>롱레인지 리어 모터</th>
+                  <th>롱레인지 듀얼 모터</th>
+                  <th>듀얼 모터 + 플러스·퍼포먼스 팩</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>2027년형 출고가</strong></td>
+                  <td>6,690만 원 (보조금 미차감 기준)</td>
+                  <td>6,990만 원 (전년 대비 200만 원 인하)</td>
+                  <td>약 7,590만~8,190만 원대 (옵션 합산)</td>
+                </tr>
+                <tr>
+                  <td><strong>구동방식 / 최고출력</strong></td>
+                  <td>후륜구동 / 약 200kW (272마력)</td>
+                  <td>사륜구동 / 400kW (544마력)</td>
+                  <td>사륜구동 / 400kW (544마력)</td>
+                </tr>
+                <tr>
+                  <td><strong>1회 충전 주행거리</strong></td>
+                  <td>511km</td>
+                  <td>455km (20~21인치 휠 기준)</td>
+                  <td>395km (22인치 퍼포먼스 팩 기준)</td>
+                </tr>
+                <tr>
+                  <td><strong>표준약관 대차료 기준</strong></td>
+                  <td>일반 승용 차급·성능 기준 적용</td>
+                  <td><strong>출력 390kW 이상</strong> 초대형 내연기관(3,500cc급) 대차 한도</td>
+                  <td><strong>출력 390kW 이상</strong> 초대형 내연기관(3,500cc급) 대차 한도</td>
+                </tr>
+                <tr>
+                  <td><strong>보험 가입 시 체크사항</strong></td>
+                  <td>파일럿 팩 기본 탑재(첨단장치 특약 확인)</td>
+                  <td>출고가 인하분 반영된 최신 차량기준가액 확인</td>
+                  <td>나파 가죽·22인치 휠·브렘보 등 추가 옵션 가액 등록 필수</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>옵션 가액 반영 주의점:</strong> 플러스 팩(600만 원), 퍼포먼스 팩(600만 원), 나파 가죽 업그레이드(400만 원), 21인치 스포츠 휠(200만 원), 일렉트로크로믹 글래스 루프(100만 원) 등 고가 패키지를 추가한 경우 보험개발원 기준가액표 기본 모델 가액과 실제 차량 가액에 최대 1,500만 원 이상 차이가 발생합니다. 전손 사고나 고가 부품 파손 시 충분한 보상을 받으려면 청약 단계에서 선택 사양을 부속품(옵션) 가액으로 정확히 추가 고지해야 합니다.</p>
+        </section>
+
+        <section id="sec-riders">
+          <h2>3. 주요 일반·전기차 전용 특약 요건 및 할인율 범위</h2>
+          <p>폴스타4 보험료를 현실적으로 낮추려면 기본 담보 설정을 마친 뒤 <strong>마일리지, 안전운전 점수(UBI), 첨단안전장치, 자녀·생활습관 특약</strong>을 중복 구조로 조합해야 합니다. 반면 전기차 고유의 고액 수리 리스크를 막기 위해서는 <strong>배터리 신품가액·충전 중 위험·견인거리 확대</strong> 등 전기차 전용 특약을 선별적으로 추가해야 합니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>2027년 적용 주요 자동차보험 할인 특약 및 전기차 전용 특약 요건·범위 비교</caption>
+              <thead>
+                <tr>
+                  <th>특약 구분</th>
+                  <th>적용 요건 및 증빙 기준</th>
+                  <th>통상 할인율 범위 / 보장 구조</th>
+                  <th>중복 및 실무 주의사항</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>마일리지(주행거리) 특약</strong></td>
+                  <td>연간 실제 주행거리 구간 충족 (최초·최종 계기판 사진 등록)</td>
+                  <td>2,000km 이하 약 34~39.5%<br>5,000km 이하 약 23~30.1%<br>10,000km 이하 약 12~18.8%</td>
+                  <td>사진 2회 미제출 시 환급 0원; 기준 거리 초과 주행해도 할증 없음</td>
+                </tr>
+                <tr>
+                  <td><strong>안전운전 점수(UBI) 특약</strong></td>
+                  <td>티맵(95점 이상 등)·카카오내비·네이버지도·커넥티드카 기준 점수 충족</td>
+                  <td>모바일 내비 기반 최대 약 23.1~27.3% 범위 (커넥티드카 등 약 13%대 상이)</td>
+                  <td>기명피보험자 본인 점수만 인정; UBI 특약 간 중복 불가(1종 택1)</td>
+                </tr>
+                <tr>
+                  <td><strong>첨단안전장치 할인 특약</strong></td>
+                  <td>전방충돌방지보조·차로이탈경고 등 출고 시 장착 원칙 (파일럿 팩 기본)</td>
+                  <td>장치 구성 및 보험사 기준별 최대 약 24.1% 범위</td>
+                  <td>차량 기본 탑재라도 보험사 청약 화면에서 장치 체크 누락 시 미적용</td>
+                </tr>
+                <tr>
+                  <td><strong>자녀·생활습관 특약</strong></td>
+                  <td>태아~만 13세 자녀(가족관계증명서 등) / 대중교통·걸음수 기준 충족</td>
+                  <td>자녀 최대 약 13.2~17% / 대중교통 약 10% / 걸음수 약 7% 수준</td>
+                  <td>자녀운전자 한정특약 가입 시 일부 자녀할인·UBI 특약 적용 제외 가능</td>
+                </tr>
+                <tr>
+                  <td><strong>블랙박스 장착 특약</strong></td>
+                  <td>차량 내 영상기록장치 고정 장착 및 장착 사진 제출</td>
+                  <td>약 0.7~6.5% 범위 (차량 연식·보험사별 상이)</td>
+                  <td>순정 빌트인 기록 기능 인정 여부는 보험사별 약관 확인 필수</td>
+                </tr>
+                <tr>
+                  <td><strong>배터리 신품가액 보상 특약</strong></td>
+                  <td>자차 가입 차량의 고전압 배터리(100kWh) 사고 파손·교체 시</td>
+                  <td>연식 경과에 따른 배터리 감가상각 차액을 신품 기준으로 보전</td>
+                  <td>고전압 배터리 단독 손상 또는 전손 시 자기부담금 공제 후 적용</td>
+                </tr>
+                <tr>
+                  <td><strong>충전 중 위험·화재 특약</strong></td>
+                  <td>전기차 충전기 연결·사용 중 감전, 화재, 폭발에 따른 피보험자 손해</td>
+                  <td>차주 상해·차량 손해 및 일부 배상 공백 보완 (보험사별 특약 상이)</td>
+                  <td>전기자동차 화재안심보험(제3자 대물 전용)과 달리 차주 본인 피해 보완</td>
+                </tr>
+                <tr>
+                  <td><strong>전기차 긴급출동·운반 지원</strong></td>
+                  <td>구동 배터리 방전·사고로 자력 주행 불가 시 정비공장 견인</td>
+                  <td>견인 무료거리 확대(통상 50~100km 이상) 및 원거리 운반·복귀비용 지원</td>
+                  <td>폴스타 공식 서비스 포인트(전국 볼보 서비스센터 연계)까지 거리 고려 필수</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec-disputes">
+          <h2>4. 실무 분쟁·예외 기준 및 2027년 적용 최신 제도 근거</h2>
+          <p>폴스타4를 포함한 최신 전기차 보험은 2026년 하반기 시행된 <strong>전기자동차 화재안심보험</strong>과 <strong>자동차보험 표준약관 개정(경상환자 8주룰·향후치료비 개편)</strong>, 그리고 2027년 순차 적용되는 소비자 권익 강화 기준이 동시에 작동합니다. 가입 전 분쟁이 잦은 예외 규정을 정확히 숙지해야 사고 후 보상 거절이나 불필요한 할증을 막을 수 있습니다.</p>
+
+          <h3>4-1. 2026~2027년 적용 최신 제도 및 법령 근거</h3>
+          <div class="table-wrap">
+            <table>
+              <caption>2027년 폴스타4 운전자에게 적용되는 핵심 자동차보험 제도 및 법령 요약</caption>
+              <thead>
+                <tr>
+                  <th>제도·법령명</th>
+                  <th>시행 및 적용 기준</th>
+                  <th>폴스타4 운전자 실무 영향</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>전기자동차 화재안심보험</strong><br>(기후에너지환경부)</td>
+                  <td>2026년 7월 1일 시행<br>(폴스타오토모티브코리아 포함 27개사 참여)</td>
+                  <td>최초 등록 후 10년 이내 차량이 주차·충전 중 화재로 제3자 대물 피해를 입히면 원인 규명 전이라도 사고당 최대 150억 원(연 450억 원) 자동 보상(차주 추가 보험료 0원, 등록 1년 내 무과실책임주의). 단, 주행 중 교통사고 화재는 제외.</td>
+                </tr>
+                <tr>
+                  <td><strong>자동차보험 표준약관 개정</strong><br>(금융감독원 · 2026.9~10 시행)</td>
+                  <td>경상환자 8주룰 및<br>향후치료비 지급 기준 개편</td>
+                  <td>상해 12~14급 경상환자가 8주 초과 치료를 받으려면 사고일로부터 7주 내 서류를 제출해 자동차손해배상진흥원 전문의료인 심사를 거쳐야 하며, 향후치료비는 1~11급 중상환자로 한정됨.</td>
+                </tr>
+                <tr>
+                  <td><strong>2027년 보험금 지급기준 정비</strong><br>(금융당국 추진 사항)</td>
+                  <td>2027년 중 순차 적용 예정<br>(약관 정비 및 맞춤형 약관)</td>
+                  <td>자동차 사고로 파손된 스마트워치 등 소지품 보상 범위 포함, 대물배상 견인비 지급 범위를 인근 정비공장까지로 명확화, 가입 특약만 담은 맞춤형 약관 제공 등 분쟁 예방 강화.</td>
+                </tr>
+                <tr>
+                  <td><strong>자동차손해배상 보장법 및<br>가입경력 안내 강화</strong></td>
+                  <td>의무보험 가입 의무 및<br>2026년 11월 청년 안내 개편</td>
+                  <td>대인배상Ⅰ·대물배상(2천만 원) 미가입 시 과태료 부과. 만 19~34세 청년 온라인 가입 시 종피보험자·군 운전병·장기렌터카 경력인정 팝업 안내 의무화.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>4-2. 실무 분쟁 및 예외 기준 4가지</h3>
+          <ul>
+            <li><strong>단독명의 vs 99:1 공동명의 경력 인정 기준:</strong> 자동차등록원부 지분 1%만 부모 명의로 두어도 부모를 기명피보험자로 설정할 수 있습니다. 그러나 부모의 우량 무사고 할인·할증 등급은 자녀에게 승계되지 않으며, 자녀가 나중에 단독명의로 전환할 때는 최초 가입 등급(11Z) 또는 종피보험자 무사고 경력(최대 3년) 범위만 반영됩니다.</li>
+            <li><strong>수입·고출력 전기차 대차 및 부품 수리 할증:</strong> 폴스타4 듀얼 모터(400kW)는 피해 시 3,500cc급 내연기관 기준 대차료를 청구할 수 있으나, 반대로 가해 사고 시 알루미늄 차체·프레임리스 도어·픽셀 LED 헤드램프·전방 레이더 센서 등 부품 수리비 단가가 높아 물적사고 할증기준금액(200만 원)을 쉽게 넘기므로 주의해야 합니다.</li>
+            <li><strong>자차 자기부담금 20%와 최소·최대 한도 구조:</strong> 자기부담금 비율 20%, 물적사고 할증기준금액 200만 원을 선택하면 통상 <strong>최저 20만 원(할증기준금액의 10%)~최고 50만 원</strong> 한도가 적용됩니다. 또한 폴스타코리아가 제공하는 공식 케어 프로그램(타이어 케어 또는 프로모션 기간 자기부담금 지원 등)의 경우 자동차보험과 이중·중복 보상이 제한되므로 약관 우선순위를 확인해야 합니다.</li>
+            <li><strong>중도 변경 및 단기특약 효력 발생 시점:</strong> 신차·중고차 신규 최초 가입은 보험료 납입 즉시 효력이 발생하지만, 기존 계약의 <strong>운전자 범위·연령 변경 및 일반 단기운전자확대특약은 변경 기준일(익일) 00시(당일 24시)</strong>부터 보장이 개시됩니다. 당일 급하게 타인이 운전할 때는 실시간 임시특약 지원 여부나 운전자 본인 명의의 원데이 보험을 이용해야 합니다.</li>
+          </ul>
+        </section>
+
+        <section id="sec-simulations">
+          <h2>5. 조건 변경 전·후 초세분화 실전 시뮬레이션 (지수·비율 모델)</h2>
+          <p>아래 시뮬레이션 3건은 특정 손해보험사의 임의 원 단위 견적을 추측하지 않고, <strong>기준 상태의 보험료를 지수 100.0으로 설정</strong>한 뒤 금융감독원 공시 경력요율·특약 할인율 범위·법정 자기부담금 산식을 적용한 비교 모델입니다. 실제 납입 금액은 <strong>[직접 확인 필요: 손해보험협회 보험다모아 및 각 보험사 다이렉트 견적 조회]</strong>에서 본인 등급을 넣어 산출하시기 바랍니다.</p>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 1. 첫차 기준(만 28세): 가입경력 인정제도 등록 전 vs 등록 후 (및 99:1 공동명의 비교)</h3>
+            <p><strong>전제 조건:</strong> 만 28세 직장인이 2027년형 폴스타4 롱레인지 리어 모터(6,690만 원)를 본인 명의로 첫 구매하고, 대인Ⅰ·Ⅱ 무한, 대물 10억 원, 자차(자기부담금 20%) 조건으로 가입하는 경우입니다. 과거 3년간 부모님 차량 자동차보험에 가족한정 종피보험자로 등재되어 무사고로 운전한 이력이 존재합니다.</p>
+            <div class="table-wrap">
+              <table>
+                <caption>첫차 기준 가입경력 인정 등록 전·후 및 부모 99:1 공동명의 비교 시뮬레이션</caption>
+                <thead>
+                  <tr>
+                    <th>구분 항목</th>
+                    <th>Case A: 경력 미등록 (최초 가입)</th>
+                    <th>Case B: 종피보험자 3년 경력·무사고 등록 후</th>
+                    <th>Case C: 부모 1% 공동명의 (부모 기명)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>적용 경력요율<br>(참조순보험요율 기준)</strong></td>
+                    <td>1년 미만 기준 100.0%<br>(할증 구간 출발)</td>
+                    <td>3년 이상 기준 71.1%<br>(경력요율 약 28.9% 하락)</td>
+                    <td>부모 3년 이상 경력(71.1%) +<br>부모 우량 등급(예: 20Z 이상) 즉시 적용</td>
+                  </tr>
+                  <tr>
+                    <td><strong>무사고 경력 반영</strong></td>
+                    <td>최초 가입 11Z 등급 적용</td>
+                    <td>최근 3년 전체 피보험자 무사고 시<br>무사고 경력 최대 3년 추가 인정</td>
+                    <td>자녀는 종피보험자 경력만 누적<br>(부모 등급은 추후 승계 불가)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>예상 보험료 지수</strong></td>
+                    <td><strong>100.0 (기준)</strong></td>
+                    <td><strong>약 53.9 ~ 71.1 수준</strong><br>(금감원 28세 예시 최대 46.1% 절감)</td>
+                    <td><strong>초기 최저 수준 (약 40~50대 예상)</strong><br>단, 지분 이전 취득세·매각 절차 동반</td>
+                  </tr>
+                  <tr>
+                    <td><strong>실무 선택 결론</strong></td>
+                    <td>사후 등록 미신청 시 과다 납부 발생</td>
+                    <td><strong>단독명의 최적안:</strong> 가입 시 또는 만기 후라도 서류 제출로 즉시 환급 가능</td>
+                    <td>만 26세 미만 초고율 구간에만 단기 유효<br>(만 28세+3년 경력 시 Case B 권장)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 2. 대물배상 2억 원 vs 10억 원 설정 및 고가차 추돌·화재 배상 비교</h3>
+            <p><strong>전제 조건:</strong> 2027년형 폴스타4 롱레인지 듀얼 모터(6,990만 원) 차주가 대물배상 한도를 최소 권장선인 2억 원으로 둘 때와 10억 원으로 상향할 때의 비용·리스크 차이를 비교한 사례입니다. (의무가입 최저한도는 2천만 원)</p>
+            <div class="table-wrap">
+              <table>
+                <caption>대물배상 2억 원 vs 10억 원 가입 시 비용 비중 및 사고 유형별 배상 한도 비교</caption>
+                <thead>
+                  <tr>
+                    <th>비교 항목</th>
+                    <th>대물배상 2억 원 설정</th>
+                    <th>대물배상 10억 원 설정</th>
+                    <th>차이 및 리스크 분석</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>전체 보험료 지수</strong></td>
+                    <td>100.0 (기준)</td>
+                    <td>약 101.0 ~ 103.0 수준<br>(통상 1~3% 내외 소폭 상승)</td>
+                    <td>연간 전체 보험료 대비 추가 비용 비중이 매우 작음</td>
+                  </tr>
+                  <tr>
+                    <td><strong>고가 수입차·다중 추돌<br>(총 대물 손해 3.8억 원 가정)</strong></td>
+                    <td>보험사 2억 원 지급 /<br><strong>차주 자부담 1.8억 원 발생</strong></td>
+                    <td>보험사 3.8억 원 전액 지급 /<br><strong>차주 자부담 0원</strong></td>
+                    <td>수입차·상가 돌진·다중 추돌 시 2억 원 한도는 단번에 초과됨</td>
+                  </tr>
+                  <tr>
+                    <td><strong>주차·충전 중 화재<br>(폴스타코리아 참여 차량)</strong></td>
+                    <td>대물 2억 원 우선 보상 +<br>전기자동차 화재안심보험 <strong>최대 150억 원</strong></td>
+                    <td>대물 10억 원 우선 보상 +<br>전기자동차 화재안심보험 <strong>최대 150억 원</strong></td>
+                    <td>주차·충전 중 제3자 대물 피해는 등록 10년 내 화재안심보험이 보완</td>
+                  </tr>
+                  <tr>
+                    <td><strong>주행 중 충돌 후 화재<br>(총 대물 손해 6억 원 가정)</strong></td>
+                    <td>화재안심보험 미적용 /<br><strong>차주 자부담 4억 원 발생</strong></td>
+                    <td>화재안심보험 미적용 /<br><strong>차주 자부담 0원</strong></td>
+                    <td>주행 중 사고는 화재안심보험 대상이 아니므로 대물 10억 원 필수</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 3. 특약 조합 할인율 체감 구조 &amp; 자차 자기부담금·물적할증 200만 원 분기점</h3>
+            <p><strong>전제 조건:</strong> 만 35세 이상, 부부 한정, 무사고 경력 3년 이상, 대물 10억 원, 자차(자기부담금 20%·최저 20만~최고 50만 원, 물적사고 할증기준 200만 원) 가입자가 할인 특약을 단계적으로 추가할 때의 지수 하락과, 이후 사고 수리비 규모별 자기부담금 및 할증 분기점을 분석한 결과입니다.</p>
+
+            <div class="table-wrap">
+              <table>
+                <caption>Part A: 폴스타4 주요 할인 특약 조합 적용 전 vs 후 체감 보험료 지수 모델</caption>
+                <thead>
+                  <tr>
+                    <th>적용 단계</th>
+                    <th>적용 특약 구성 및 전제 조건</th>
+                    <th>단계별 할인율 범위</th>
+                    <th>누적 보험료 지수 (단순 참고)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>0단계 (기본)</strong></td>
+                    <td>할인 특약 미적용 상태 (부부·만 35세 한정 기준)</td>
+                    <td>0%</td>
+                    <td><strong>100.0</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>1단계 (+장치)</strong></td>
+                    <td>파일럿 팩 기본 첨단안전장치 + 블랙박스 특약 추가</td>
+                    <td>첨단 최대 약 24.1% + 블박 0.7~6.5% 범위 (일부 담보 적용)</td>
+                    <td><strong>약 75 ~ 88 수준</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>2단계 (+UBI)</strong></td>
+                    <td>안전운전 점수 특약 1종 추가 (예: 티맵 95점 이상 등)</td>
+                    <td>해당 특약 구간 최대 약 23.1~27.3% 범위</td>
+                    <td><strong>약 56 ~ 72 수준</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>3단계 (+마일리지)</strong></td>
+                    <td>연 5,000km 이하 주행거리 후정산 환급 완료 시</td>
+                    <td>해당 구간 약 23~30.1% 환급</td>
+                    <td><strong>약 40 ~ 55 수준</strong> (체감 절감 극대화)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><em>※ 주의: 다수 특약의 중복 할인은 단순 산술 합산이 아니라 각 특약이 적용되는 담보 기준(전 담보 vs 대인·대물·자차 등)에 따라 순차 곱연산 방식으로 적용되며, 보험사별 최대 중복 한도가 제한될 수 있습니다.</em></p>
+
+            <div class="table-wrap">
+              <table>
+                <caption>Part B: 폴스타4 수리비 규모별 자차 자기부담금(20%, 20만~50만 원) 및 물적할증 200만 원 분기 결과</caption>
+                <thead>
+                  <tr>
+                    <th>자차 수리비 사례<br>(본인 과실 100% 가정)</th>
+                    <th>비율 계산액<br>(수리비 × 20%)</th>
+                    <th>최저·최고 한도 적용<br>실제 자기부담금</th>
+                    <th>물적할증 200만 원 기준<br>등급 및 갱신 영향</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>사례 ① 80만 원</strong><br>(경미한 범퍼·센서 긁힘)</td>
+                    <td>16만 원</td>
+                    <td><strong>20만 원</strong><br>(최저 20만 원 하한 적용)</td>
+                    <td>사고점수 0.5점(등급 유지) /<br>단, 3년 무사고 할인 유예 및 건수요율로 갱신 시 소폭 인상 가능 → <strong>자비 수리 또는 환입 비교 권장</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>사례 ② 180만 원</strong><br>(레이더·범퍼 부분 교체)</td>
+                    <td>36만 원</td>
+                    <td><strong>36만 원</strong><br>(20만~50만 원 구간 내)</td>
+                    <td>200만 원 이하이므로 0.5점(할인할증 등급 유지) /<br>직전 1년 내 추가 사고 1건 더 발생 시 합산·건수 할증 전환</td>
+                  </tr>
+                  <tr>
+                    <td><strong>사례 ③ 350만 원</strong><br>(픽셀 LED 헤드램프·도어 파손)</td>
+                    <td>70만 원</td>
+                    <td><strong>50만 원</strong><br>(최고 50만 원 상한 적용)</td>
+                    <td>200만 원 초과로 <strong>사고점수 1점(1등급 하락, 약 7.1% 할증 요인)</strong> + 무사고 할인 유예 3년 지속 → 자차 보험처리 유리</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="sec-faq">
+          <h2>6. 자주 묻는 질문 (FAQ)</h2>
+
+          <div class="faq-item">
+            <h3>폴스타4 보험료가 일반 국산 중형 전기차보다 비싼 편인가요?</h3>
+            <p>폴스타4는 2027년형 기준 출고가가 6,690만 원에서 8,190만 원대 수준이고 수입 전기차 부품비와 수리비 구조가 반영되어 자기차량손해 담보 비중이 국산 중형 전기차보다 높게 형성되는 편입니다. 다만 실제 자차 요율은 분기마다 갱신되는 보험개발원 차량모델등급([직접 확인 필요: 보험개발원 차량모델등급 조회])과 운전자의 무사고 등급에 따라 크게 달라집니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>폴스타4는 파일럿 팩이 기본인데 첨단안전장치 할인 특약을 자동으로 적용받나요?</h3>
+            <p>2027년형 폴스타4에는 파일럿 어시스트와 자동긴급제동 등 주행 보조 장치가 기본 적용되지만, 첨단안전장치 할인 특약은 보험사 전산에서 출고 사양을 직접 선택하거나 장착 증빙을 확인해야 적용되는 경우가 많습니다. 또한 단일 장치 인정인지 복합 장치 동시 장착 기준인지에 따라 할인율(최대 약 24.1% 범위)이 달라지므로 가입 단계에서 특약 체크 여부를 반드시 확인해야 합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>폴스타4는 전기차 화재안심보험이 자동 적용되니 대물배상을 2억 원만 가입해도 되나요?</h3>
+            <p>아닙니다. 2026년 7월 시행된 전기자동차 화재안심보험(참여 제작사 폴스타오토모티브코리아 포함)은 최초 등록 후 10년 이내 차량의 주차 또는 충전 중 발생한 화재로 인한 제3자 대물 피해만 사고당 최대 150억 원 한도로 보장합니다. 주행 중 교통사고나 충돌 직후 발생한 화재, 다중 추돌에 따른 배상 책임은 기존 자동차보험 대물배상 한도 내에서 처리되므로 고가 차량과 충전 인프라 환경을 고려해 10억 원 설정이 권장됩니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>사회초년생이 폴스타4를 구매할 때 부모님과 99대 1 공동명의를 하는 게 무조건 유리한가요?</h3>
+            <p>단기적인 첫해 보험료 절감에는 유리할 수 있으나 장기적인 무사고 등급 축적 측면에서는 불리할 수 있습니다. 등록원부 지분 1%를 가진 부모를 기명피보험자로 두면 부모의 우량 등급이 적용되지만, 추후 자녀 단독명의로 전환할 때 부모의 무사고 할인·할증 등급은 승계되지 않고 자녀 본인은 최대 3년의 종피보험자 가입경력과 최근 3년 무사고 경력만 제한적으로 인정받기 때문입니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>폴스타4 배터리 파손 시 기본 자차보험 외에 배터리 신품가액 보상 특약이 왜 필요한가요?</h3>
+            <p>기본 자기차량손해 담보는 사고로 고전압 배터리(폴스타4 기준 100kWh)를 신품으로 교체해야 할 때 차량 연식에 따른 감가상각 비용을 제외하고 보상하는 구조입니다. 배터리 신품가액(신가) 보상 특약에 가입해 두면 감가상각으로 인해 차주가 떠안아야 하는 신품 교체 차액을 약관 조건 내에서 보전받을 수 있습니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>보험 기간 중간에 배우자나 가족을 운전자로 추가하면 당일부터 바로 보장되나요?</h3>
+            <p>일반적인 운전자 범위 변경과 단기운전자확대특약은 변경 신청일 당일 24시(다음 날 0시)부터 효력이 발생하는 것이 원칙이므로 당일 운전 중 사고는 보상에서 제외됩니다. 당일 즉시 다른 운전자가 운전해야 한다면 실시간 효력이 개시되는 임시운전자 특약 제공 여부를 확인하거나, 운전할 본인이 직접 원데이 자동차보험에 가입해야 보상 공백을 막을 수 있습니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>폴스타4 접촉사고 수리비가 200만 원 이하로 나오면 다음 해 보험료가 전혀 오르지 않나요?</h3>
+            <p>물적사고 할증기준금액 200만 원 이하의 단건 사고는 사고점수 0.5점이 적용되어 할인·할증 등급 하락은 피할 수 있으나, 직전 3년 무사고 할인 혜택 유예와 사고 건수별 특성요율 반영으로 갱신 보험료는 인상될 수 있습니다. 만기 갱신 전에 보험사로부터 지급 보험금 규모와 3년 예상 보험료 인상분을 비교 확인한 뒤 소액이라면 보험금 환입 제도를 검토하는 것이 유리합니다.</p>
+          </div>
+        </section>
+      </article>
     </main>
-  </body>
+
+    <footer>
+      <p><strong>정보 출처 및 법적 근거 안내:</strong> 본 문서는 「자동차손해배상 보장법」, 금융감독원 「자동차보험 표준약관」 및 보도자료, 금융위원회 「자동차보험 경력인정기준 개선방안」, 보험개발원 「차량기준가액 및 차량모델등급 제도」, 기후에너지환경부 「전기자동차 화재안심보험」 공식 제도 기준을 바탕으로 작성되었습니다.</p>
+      <p><strong>면책 고지:</strong> 본 페이지에 수록된 보험료 지수 시뮬레이션과 특약 할인율 범위는 제도 이해를 돕기 위한 일반 정보 제공 목적이며, 특정 보험사의 확정 상품 견적이나 가입 권유가 아닙니다. 실제 가입 보험료, 세부 특약 중복 제한, 차량모델등급 및 약관 해석은 가입 시점 각 손해보험사의 공식 약관과 상품공시실을 통해 반드시 최종 확인하시기 바랍니다.</p>
+    </footer>
+  </div>
+</body>
 </html>
